@@ -1,16 +1,83 @@
-# React + Vite
+# TuDepaCheck
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Landing page profesional para **TuDepaCheck**, servicio de inspección técnica y estructural de departamentos nuevos en Lima, Perú.
 
-Currently, two official plugins are available:
+## Tecnologías
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React 19** + **Vite 8**
+- **Tailwind CSS** (CDN + Vite plugin)
+- **Framer Motion** para animaciones
+- **React Router DOM** para navegación SPA
 
-## React Compiler
+## Estructura del Proyecto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+src/
+├── components/
+│   ├── GlobalHeader.jsx    # Navbar fija con menú móvil
+│   └── GlobalFooter.jsx    # Footer con columnas de navegación
+├── views/
+│   ├── Home.jsx            # Hero + Trust Bar + Problem/Solution + Social Proof
+│   ├── Services.jsx        # Grid bento de servicios con 3D tilt
+│   ├── About.jsx           # Perfil del ingeniero + filosofía
+│   ├── BlogHub.jsx         # Blog con búsqueda y filtros por categoría
+│   ├── BlogArticle.jsx     # Artículo individual con sidebar
+│   ├── FAQ.jsx             # Acordeón de preguntas frecuentes
+│   ├── Contact.jsx         # Formulario de contacto + datos
+│   ├── Legal.jsx           # Términos, Privacidad, Libro de Reclamaciones
+│   └── ThankYou.jsx        # Página de confirmación post-envío
+├── index.css               # Estilos globales y animaciones
+├── App.jsx                 # Router principal + transiciones de página
+└── main.jsx                # Entry point con BrowserRouter
+```
 
-## Expanding the ESLint configuration
+## Inicio Rápido
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+# Instalar dependencias
+npm install
+
+# Ejecutar en desarrollo
+npm run dev
+
+# Build para producción
+npm run build
+
+# Preview del build
+npm run preview
+```
+
+## Características
+
+- Diseño responsive (mobile-first)
+- Animaciones de scroll con Intersection Observer
+- Cursor personalizado en desktop
+- Transiciones de página con Framer Motion
+- Blog con búsqueda y filtros por categoría
+- Formulario de contacto con validación
+- SEO optimizado (meta tags, Open Graph, Schema.org)
+- Custom cursor en desktop
+
+## Rutas
+
+| Ruta | Descripción |
+|------|-------------|
+| `/` | Página de inicio |
+| `/servicios` | Detalle de servicios de inspección |
+| `/nosotros` | Perfil del ingeniero fundador |
+| `/blog` | Hub del blog con artículos |
+| `/blog/:slug` | Artículo individual |
+| `/faq` | Preguntas frecuentes |
+| `/contacto` | Formulario de contacto |
+| `/legal` | Términos, privacidad y libro de reclamaciones |
+| `/gracias` | Página de confirmación |
+
+## Contacto
+
+- **WhatsApp:** +51 987 654 321
+- **Email:** hola@tudepacheck.pe
+- **Ubicación:** Lima Metropolitana, Perú
+
+## Licencia
+
+© 2026 TuDepaCheck. Todos los derechos reservados.

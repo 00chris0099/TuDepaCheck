@@ -165,7 +165,7 @@ export default function About() {
           <p className="font-body text-primary text-[18px] mb-10 fade-in-up">
             Habla directamente con el ingeniero responsable de tu inspección. Resolvemos tus dudas antes de que tomes la decisión más importante de tu vida.
           </p>
-          <a className="magnetic-btn shimmer-btn inline-flex items-center gap-3 bg-secondary px-12 py-5 rounded-full text-white font-display font-bold text-[18px] shadow-[0_15px_30px_-10px_rgba(197,160,89,0.4)] transition-all" href="https://wa.me/yournumber" target="_blank" rel="noreferrer">
+          <a className="magnetic-btn shimmer-btn inline-flex items-center gap-3 bg-secondary px-12 py-5 rounded-full text-white font-display font-bold text-[18px] shadow-[0_15px_30px_-10px_rgba(197,160,89,0.4)] transition-all" href="https://wa.me/51987654321" target="_blank" rel="noreferrer">
             <span className="material-symbols-outlined">chat</span>
             Escribir al WhatsApp
           </a>

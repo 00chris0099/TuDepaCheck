@@ -34,10 +34,10 @@ export default function Home() {
               Aseguramos que tu nueva propiedad cumpla con los estándares técnicos y estructurales. No recibas llaves sin la validación de nuestros ingenieros expertos.
             </p>
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6">
-              <button className="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-lg font-label-bold pulse-cta hover:bg-secondary-fixed transition-colors flex items-center gap-3 shadow-soft">
+              <a href="https://wa.me/51987654321" target="_blank" rel="noopener noreferrer" className="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-lg font-label-bold pulse-cta hover:bg-secondary-fixed transition-colors flex items-center gap-3 shadow-soft">
                 <span className="material-symbols-outlined">chat</span>
                 Agendar Pre-Diagnóstico por WhatsApp
-              </button>
+              </a>
             </div>
             <div className="mt-6 flex items-center gap-2">
               <div className="flex text-secondary">
@@ -132,10 +132,10 @@ export default function Home() {
               <p className="font-body-md text-on-surface-variant mb-10">
                 Esto te brinda el respaldo legal necesario ante cualquier controversia con la constructora, asegurando que tus observaciones tengan peso técnico real.
               </p>
-              <button className="border-2 border-secondary text-secondary px-8 py-4 rounded-lg font-label-bold hover:bg-secondary/10 transition-colors flex items-center gap-2">
+              <a href="https://wa.me/51987654321" target="_blank" rel="noopener noreferrer" className="border-2 border-secondary text-secondary px-8 py-4 rounded-lg font-label-bold hover:bg-secondary/10 transition-colors flex items-center gap-2">
                 <span className="material-symbols-outlined">person</span>
                 Hablar con el Ingeniero
-              </button>
+              </a>
             </div>
           </div>
         </div>

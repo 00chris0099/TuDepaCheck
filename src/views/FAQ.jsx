@@ -86,7 +86,7 @@ export default function FAQ() {
               <p className="font-body-md text-primary-fixed mb-10 max-w-xl z-10 text-white/80">
                 Nuestros ingenieros especialistas están listos para asesorarte en tiempo real sobre tu caso particular.
               </p>
-              <a className="z-10 group relative inline-flex items-center px-10 py-5 bg-secondary text-on-secondary font-label-bold text-label-bold rounded-full transition-all duration-300 transform hover:scale-105 active:scale-95 pulse-gold text-white" href="https://wa.me/your-number" target="_blank" rel="noreferrer">
+              <a className="z-10 group relative inline-flex items-center px-10 py-5 bg-secondary text-on-secondary font-label-bold text-label-bold rounded-full transition-all duration-300 transform hover:scale-105 active:scale-95 pulse-gold text-white" href="https://wa.me/51987654321" target="_blank" rel="noreferrer">
                 <span className="material-symbols-outlined mr-2">chat</span>
                 Chatear por WhatsApp
               </a>

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /gracias
+Disallow: /legal
+
+Sitemap: https://tudepacheck.pe/sitemap.xml
