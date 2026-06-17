@@ -1,0 +1,80 @@
+<!doctype html>
+<html class="scroll-smooth" lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TuDepaCheck - Inspección Técnica de Departamentos en Lima</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#86a0cd",
+              "inverse-primary": "#adc7f7",
+              "tertiary-container": "#333638",
+              "inverse-on-surface": "#f3f0f0",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "background": "#fbf9f8",
+              "surface-bright": "#fbf9f8",
+              "outline-variant": "#c4c6cf",
+              "on-tertiary-container": "#9d9fa1",
+              "surface-container-highest": "#e4e2e1",
+              "error-container": "#ffdad6",
+              "on-secondary-container": "#785a1a",
+              "secondary": "#C5A059",
+              "on-background": "#1b1c1c",
+              "secondary-container": "#fed488",
+              "surface-container": "#f0eded",
+              "on-error": "#ffffff",
+              "on-secondary-fixed": "#261900",
+              "secondary-fixed": "#ffdea5",
+              "primary-container": "#1A365D",
+              "surface": "#fbf9f8",
+              "on-primary-fixed-variant": "#2d476f",
+              "on-tertiary": "#ffffff",
+              "tertiary": "#1e2122",
+              "on-surface": "#1b1c1c",
+              "tertiary-fixed": "#e1e2e4",
+              "on-primary-fixed": "#001b3c",
+              "surface-container-high": "#eae8e7",
+              "inverse-surface": "#303030",
+              "primary": "#1A365D",
+              "primary-fixed": "#d6e3ff",
+              "on-error-container": "#93000a",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed-dim": "#adc7f7",
+              "surface-dim": "#dcd9d9",
+              "surface-tint": "#455f88",
+              "on-secondary-fixed-variant": "#5d4201",
+              "secondary-fixed-dim": "#e9c176",
+              "outline": "#74777f",
+              "tertiary-fixed-dim": "#c5c6c8",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#43474e",
+              "surface-container-low": "#f6f3f2",
+              "on-tertiary-fixed": "#191c1e",
+              "surface-variant": "#e4e2e1",
+              "on-tertiary-fixed-variant": "#444749"
+            },
+            borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+            spacing: { "section-padding": "120px", "margin-desktop": "48px", "container-max": "1200px", "unit": "8px", "margin-mobile": "16px", "gutter": "24px" },
+            fontFamily: {
+              "display": ["Montserrat"], "body-lg": ["Inter"], "body-md": ["Inter"],
+              "label-bold": ["Inter"], "headline-md": ["Montserrat"],
+              "headline-lg-mobile": ["Montserrat"], "headline-lg": ["Montserrat"], "caption": ["Inter"]
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
